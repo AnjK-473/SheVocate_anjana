@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+body{
+background-color:#0F0B1A;
+background: url("./assets/Lavender_background_pic01.jpg");
+background-size: cover;
+background-repeat: no-repeat;
+color:#E9D5FF;
+font-family: 'Inter', sans-serif;
+}
+
+/* glass effect */
+
+.glass{
+background: rgba(255,255,255,0.08);
+backdrop-filter: blur(16px);
+border:1px solid rgba(255,255,255,0.15);
+border-radius:18px;
+}
+
+/* glowing button */
+
+.glow-btn{
+background:linear-gradient(135deg,#7C3AED,#A855F7);
+box-shadow:0 0 20px rgba(168,85,247,0.6);
+transition:0.3s;
+}
+
+.glow-btn:hover{
+box-shadow:0 0 30px rgba(168,85,247,0.9);
+}
+
+/* sunset accent */
+
+.sun-accent{
+color:#F59E0B;
+}
+
+ul li::marker{
+color:#A855F7;
+font-size:1.1rem;
+}
